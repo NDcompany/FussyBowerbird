@@ -1,0 +1,7 @@
+{
+  "name": "fussy-bowerbird",
+  "owner": { "name": "N&D Co." },
+  "plugins": [
+    { "name": "fussy-bowerbird", "source": "./", "description": "Cover images that never repeat." }
+  ]
+}

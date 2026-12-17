@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}}</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151517);--ink:light-dark(#17171a,#f1f1ee);--line:light-dark(#d9d9dc,#38383d)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main,header{max-width:1240px;margin:auto;padding:24px 20px}
+h1{margin:0;font-size:36px;line-height:1.1}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,480px),1fr));gap:36px 28px}
+img{width:100%;display:block}
+.new{border:1px solid var(--line)}
+h2{font-size:17px;margin:8px 0 0;overflow-wrap:anywhere}
+label{display:inline-flex;gap:8px;align-items:center;min-height:44px}
+input{width:20px;height:20px}
+figure{margin:8px 0 0;width:200px}
+figcaption{font-size:14px}
+footer{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 20px}
+button{font:600 16px system-ui;min-height:44px;padding:0 18px;margin-right:12px}
+</style>
+<header><h1>{{title}}</h1><p>Nothing here is live. Tick what needs a change, then copy the answer into the chat.</p></header>
+<main>{{items}}</main>
+<footer><button>Copy my answer</button><span aria-live="polite"></span></footer>
+<script>
+const boxes=[...document.querySelectorAll('input')],out=document.querySelector('span');
+const answer=()=>{const c=boxes.filter(b=>b.checked).map(b=>b.value);return c.length?'Change: '+c.join(', ')+'. The rest are approved.':'All approved.'};
+const show=()=>out.textContent=answer();show();addEventListener('change',show);
+document.querySelector('button').onclick=()=>navigator.clipboard.writeText(answer()).then(()=>out.textContent='Copied: '+answer());
+</script>
+</html>

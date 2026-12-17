@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Hind:wght@600&display=block">
+<style>*{margin:0;box-sizing:border-box}html,body{width:1200px;height:630px;overflow:clip}
+:root{--wood:#b8743c;--wood2:#8f5527;--felt:#f3e7cf;--felt2:#dccbab;--b:#2453d6;--b2:#16338c;--b3:#7fa2f5;--ink:#1d1a16}
+text{font-family:"Rozha One";fill:var(--ink)}.s{font-family:Hind;font-weight:600}</style></head>
+<body><svg width="1200" height="630" viewBox="0 0 1200 630" style="position:absolute;inset:0">
+<rect width="1200" height="630" fill="var(--wood)"/>
+<path d="M0 16H1200M0 614H1200" stroke="var(--wood2)" stroke-width="4"/>
+<g transform="translate(6,2)"><g id="cells"></g>
+<text x="66" y="176" font-size="100" style="letter-spacing:-2px">Fussy</text>
+<text x="66" y="272" font-size="100" style="letter-spacing:-2px">Bowerbird</text>
+<text class="s" x="70" y="338" font-size="35">Cover images that never repeat</text>
+<g transform="translate(11,7)">
+<!-- button --><g transform="translate(688,130)"><circle r="56" fill="var(--b2)" cy="7"/><circle r="56" fill="var(--b)"/><circle r="38" fill="none" stroke="var(--b2)" stroke-width="6"/><g fill="var(--felt)"><circle cx="-12" cy="-12" r="7"/><circle cx="12" cy="-12" r="7"/><circle cx="-12" cy="12" r="7"/><circle cx="12" cy="12" r="7"/></g></g>
+<!-- feather --><g transform="translate(881,130) rotate(34)"><path d="M0 -78C40 -50 36 20 4 58L0 84L-4 58C-36 20 -40 -50 0 -78z" fill="var(--b)"/><path d="M0 -70V84M0 -30L22 -46M0 0L28 -20M0 28L24 8M0 -30L-22 -46M0 0L-28 -20M0 28L-24 8" stroke="var(--b2)" stroke-width="5" fill="none"/></g>
+<!-- peg --><g transform="translate(1074,127) rotate(-12) scale(.9)"><path d="M-8 -74H-22C-30 -44 -28 -26 -38 -12V74H-22L-4 10z" fill="var(--b)"/><path d="M8 -74H22C30 -44 28 -26 38 -12V74H22L4 10z" fill="var(--b3)"/><path d="M-42 -10H42M-42 3H42" stroke="var(--b2)" stroke-width="9" stroke-linecap="round"/></g>
+<!-- key --><g transform="translate(686,324) rotate(-38) scale(.9)"><circle cx="-38" r="33" fill="var(--b)"/><circle cx="-46" r="11" fill="var(--felt)"/><path d="M-10 -9H76V30H60V12H46V24H32V9H-10z" fill="var(--b)"/></g>
+<!-- marble --><g transform="translate(881,322)"><circle r="52" fill="var(--b3)"/><path d="M-48 -18C-10 -50 14 10 50 -14C54 18 28 52 -6 52C-4 18 -30 10 -48 -18z" fill="var(--b)"/><circle cx="-18" cy="-27" r="9" fill="#fff"/></g>
+<!-- cap --><g transform="translate(1074,322)"><path id="cap" fill="var(--b2)"/><circle r="44" fill="var(--b)"/><circle r="33" fill="none" stroke="var(--b3)" stroke-width="5"/><text y="13" font-size="40" text-anchor="middle" style="fill:var(--felt);font-size:40px" data-ignore>F</text></g>
+<!-- comb --><g transform="translate(112,516) rotate(-9) scale(.92)"><path id="comb" fill="var(--b)"/></g>
+<!-- stamp --><g transform="translate(303,514) rotate(7)"><rect x="-48" y="-58" width="96" height="116" fill="#fff" stroke="var(--b)" stroke-width="9" stroke-dasharray="9 8"/><rect x="-35" y="-45" width="70" height="90" fill="var(--b3)"/><path d="M-35 45V14L-12 -10L8 12L18 2L35 20V45z" fill="var(--b2)"/><circle cx="15" cy="-23" r="11" fill="#fff"/></g>
+<!-- spoon --><g transform="translate(495,514) rotate(42)"><ellipse cy="-50" rx="26" ry="36" fill="var(--b)"/><ellipse cy="-52" rx="15" ry="24" fill="var(--b2)"/><path d="M-6 -18H6L10 84H-10z" fill="var(--b)"/></g>
+<!-- thread --><g transform="translate(688,514)"><rect x="-44" y="-58" width="88" height="17" rx="5" fill="var(--wood)"/><rect x="-44" y="41" width="88" height="17" rx="5" fill="var(--wood)"/><rect x="-33" y="-41" width="66" height="82" fill="var(--b)"/><path d="M-33 -26L33 -33M-33 -10L33 -17M-33 6L33 -1M-33 22L33 15M-33 37L33 31" stroke="var(--b2)" stroke-width="5"/></g>
+<!-- ring pull --><g transform="translate(881,514) rotate(24)"><path d="M0 -66C30 -66 40 -40 36 -8C34 34 40 66 0 66C-40 66 -34 34 -36 -8C-40 -40 -30 -66 0 -66z" fill="var(--b)"/><ellipse cy="30" rx="20" ry="22" fill="var(--felt)"/><circle cy="-36" r="15" fill="var(--b3)"/><circle cy="-36" r="5" fill="var(--b2)"/><path d="M-22 -8H22" stroke="var(--b2)" stroke-width="6"/></g>
+</g>
+<text class="s" x="1083" y="512" font-size="32" text-anchor="middle">your</text><text class="s" x="1083" y="550" font-size="32" text-anchor="middle">next one</text>
+</g></svg><script>
+const cell=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="var(--wood2)"/><rect x="${x+9}" y="${y+11}" width="${w-9}" height="${h-11}" fill="var(--felt2)"/><rect x="${x+18}" y="${y+22}" width="${w-18}" height="${h-22}" fill="var(--felt)"/>`;
+let c=cell(22,32,562,372);for(let r=0;r<3;r++)for(let i=0;i<6;i++)if(r==2||i>2)c+=cell(22+i*193,32+r*193,178,178);
+document.querySelector('#cells').innerHTML=c;
+let d='';for(let i=0;i<126;i++){const a=i*Math.PI/63,q=57+5*Math.cos(a*21);d+=(i?'L':'M')+(q*Math.cos(a)).toFixed(1)+' '+(q*Math.sin(a)).toFixed(1)}document.querySelector('#cap').setAttribute('d',d+'z');
+let k='M-64 -40H64V36';for(let i=0;i<10;i++){const x=64-i*13.4;k+=`H${(x-7).toFixed(1)}V-8H${(x-13.4).toFixed(1)}V36`}document.querySelector('#comb').setAttribute('d',k+'V-40z');
+</script></body></html>
