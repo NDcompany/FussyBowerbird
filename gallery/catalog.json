@@ -1,0 +1,1907 @@
+{
+ "version": 1,
+ "made_by": "FussyBowerbird",
+ "count": 75,
+ "designs": [
+  {
+   "id": "FB-001",
+   "key": "newsprint-front-page",
+   "name": "Newsprint front page",
+   "fonts": [
+    "Zilla Slab",
+    "Spectral",
+    "Libre Franklin"
+   ],
+   "colours": [
+    "oklch(94% .011 92)",
+    "oklch(90.5% .015 88)",
+    "oklch(17% .012 60)",
+    "oklch(46% .014 60)",
+    "oklch(68% .016 75)",
+    "oklch(34% .012 60)"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-001-newsprint-front-page.webp",
+   "source": "source/FB-001-newsprint-front-page.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Trending GitHub Repos, Fall 2026: 14 Picks From 11,223 New Projects",
+    "url": "https://scriptxeno.github.io/posts/trending-github-repos-fall-2026/"
+   },
+   "reference": "in-house"
+  },
+  {
+   "id": "FB-002",
+   "key": "studio-proof-sheet",
+   "name": "Studio proof sheet",
+   "fonts": [
+    "Hedvig Letters Serif",
+    "Geist",
+    "JetBrains Mono"
+   ],
+   "colours": [
+    "oklch(97.2% .006 215)",
+    "oklch(99% .004 215)",
+    "oklch(16% .032 250)",
+    "oklch(34% .022 245)",
+    "oklch(49% .018 240)",
+    "oklch(84% .01 225)"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-002-studio-proof-sheet.webp",
+   "source": "source/FB-002-studio-proof-sheet.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Claude Code Skills Explained: Install, Write, Best on GitHub",
+    "url": "https://scriptxeno.github.io/posts/claude-code-skills-guide/"
+   },
+   "reference": "in-house"
+  },
+  {
+   "id": "FB-003",
+   "key": "wayfinding-departures-board",
+   "name": "Wayfinding departures board (night)",
+   "fonts": [
+    "Chivo Mono"
+   ],
+   "colours": [
+    "oklch(15% .012 262)",
+    "oklch(96% .005 250)",
+    "oklch(70% .014 255)",
+    "oklch(31% .014 262)",
+    "oklch(62% .2 264)",
+    "oklch(81% .16 82)"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-003-wayfinding-departures-board.webp",
+   "source": "source/FB-003-wayfinding-departures-board.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Best MCP Servers for Claude Code (Dec 2026) and How to Add Them",
+    "url": "https://scriptxeno.github.io/posts/best-mcp-servers-claude-code/"
+   },
+   "reference": "in-house"
+  },
+  {
+   "id": "FB-004",
+   "key": "paste-up-board-kraft",
+   "name": "Paste-up board, kraft",
+   "fonts": [
+    "League Gothic",
+    "Newsreader",
+    "JetBrains Mono"
+   ],
+   "colours": [
+    "oklch(73% .068 70)",
+    "oklch(97% .008 90)",
+    "oklch(17% .01 60)",
+    "oklch(28% .026 62)",
+    "oklch(84% .012 85)",
+    "oklch(93% .2 112)"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-004-paste-up-board-kraft.webp",
+   "source": "source/FB-004-paste-up-board-kraft.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Best Open-Source Email Marketing Software (2026): 13 Compared",
+    "url": "https://scriptxeno.github.io/posts/open-source-email-marketing-software/"
+   },
+   "reference": "in-house"
+  },
+  {
+   "id": "FB-005",
+   "key": "almanac-reference-table",
+   "name": "Almanac reference table",
+   "fonts": [
+    "Hanken Grotesk",
+    "Newsreader",
+    "IBM Plex Mono"
+   ],
+   "colours": [
+    "oklch(84% .012 245)",
+    "oklch(16% .02 245)",
+    "oklch(38% .016 245)",
+    "oklch(73% .013 240)",
+    "oklch(32% .018 240)",
+    "oklch(45% .18 350)"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-005-almanac-reference-table.webp",
+   "source": "source/FB-005-almanac-reference-table.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Self-Hosted AI Assistant: 10 ChatGPT Alternatives (Dec 2026)",
+    "url": "https://scriptxeno.github.io/posts/self-hosted-ai-assistant/"
+   },
+   "reference": "in-house"
+  },
+  {
+   "id": "FB-006",
+   "key": "printer-s-broadside-price-bi",
+   "name": "Printer's broadside price bill",
+   "fonts": [
+    "Six Caps",
+    "Bevan",
+    "Archivo Narrow"
+   ],
+   "colours": [
+    "oklch(92% .028 88)",
+    "oklch(18% .01 50)",
+    "oklch(43% .02 62)",
+    "oklch(75% .028 82)",
+    "oklch(53% .19 33)"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-006-printer-s-broadside-price-bi.webp",
+   "source": "source/FB-006-printer-s-broadside-price-bi.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Open-Source Zapier Alternatives (Dec 2026): 8 Self-Hosted Picks",
+    "url": "https://scriptxeno.github.io/posts/open-source-zapier-alternatives/"
+   },
+   "reference": "in-house"
+  },
+  {
+   "id": "FB-007",
+   "key": "car-workshop-manual-wiring-d",
+   "name": "Car workshop-manual wiring diagram: two connector blocks, colour-coded looms drawn to scale, cut grey wires for the unconnected repos",
+   "fonts": [
+    "Barlow Condensed",
+    "Barlow"
+   ],
+   "colours": [
+    "oklch(94% .028 95)",
+    "oklch(24% .02 250)",
+    "oklch(44% .02 250)",
+    "oklch(88% .035 95)",
+    "oklch(54% .19 28)",
+    "oklch(45% .12 250)"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-007-car-workshop-manual-wiring-d.webp",
+   "source": "source/FB-007-car-workshop-manual-wiring-d.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "AGENTS.md vs CLAUDE.md: What 10,000 Repos Show (Dec 2026)",
+    "url": "https://scriptxeno.github.io/posts/agents-md-vs-claude-md/"
+   },
+   "reference": "reproduction factory colour wiring diagrams (1957 Cadillac, 1965 Corvair sheets), 2026-12-16"
+  },
+  {
+   "id": "FB-008",
+   "key": "sonar",
+   "name": "Radar plotting sheet, pale green, risky hosts circled in red grease pencil",
+   "fonts": [
+    "Martian Mono",
+    "Hepta Slab"
+   ],
+   "colours": [
+    "#e3ecd9",
+    "#5f9478",
+    "#1d3a2e",
+    "#d4351c"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-008-sonar.webp",
+   "source": "source/FB-008-sonar.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "SmartSubAI: Revolutionizing Subdomain Enumeration with AI-Powered Risk Assessment",
+    "url": "https://scriptxeno.github.io/posts/smartsubai-ai-powered-domain-allocation-tool/"
+   },
+   "reference": "Pinterest 'vintage sonar screen graphic poster', 2026-12-17"
+  },
+  {
+   "id": "FB-009",
+   "key": "hook",
+   "name": "The @ as a feathered fish hook over still water",
+   "fonts": [
+    "Gloock",
+    "Work Sans"
+   ],
+   "colours": [
+    "#bcd9cf",
+    "#8fbdb1",
+    "#14302f",
+    "#d63a2a",
+    "#f0b429",
+    "#fbf4e1"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-009-hook.webp",
+   "source": "source/FB-009-hook.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "MailGrab – The Ultimate Email Scraper That Does It All",
+    "url": "https://scriptxeno.github.io/posts/mailgrab-the-ultimate-email-scraper/"
+   },
+   "reference": "Pinterest fishing lure prints, 2026-12-17"
+  },
+  {
+   "id": "FB-010",
+   "key": "patches",
+   "name": "Two embroidered merit patches on green felt",
+   "fonts": [
+    "Rokkitt"
+   ],
+   "colours": [
+    "#3a4024",
+    "#e3b48a",
+    "#5b6236",
+    "#4d5430",
+    "#6a7242",
+    "#f4ead0"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-010-patches.webp",
+   "source": "source/FB-010-patches.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "How to Achieve the Pull Shark and Pair Extraordinaire Badge on GitHub with Ease",
+    "url": "https://scriptxeno.github.io/posts/achieve-github-badge-with-ease/"
+   },
+   "reference": "Pinterest scout patches, 2026-12-17"
+  },
+  {
+   "id": "FB-011",
+   "key": "copybook",
+   "name": "School copybook page, three hands and inks",
+   "fonts": [
+    "Homemade Apple",
+    "Nothing You Could Do",
+    "La Belle Aurore",
+    "Andika"
+   ],
+   "colours": [
+    "#c9921f",
+    "#fffdf6",
+    "#8fb6dd",
+    "#e0605a",
+    "#1c3f9e",
+    "#22222a"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-011-copybook.webp",
+   "source": "source/FB-011-copybook.html",
+   "skill_example": "skills/fussy-bowerbird/examples/copybook.html",
+   "used_on": {
+    "title": "Convert Text to Handwriting with This Free Online Tool | Perfect for Assignments",
+    "url": "https://scriptxeno.github.io/posts/text-to-handwriting-convert-text-to-handwriting/"
+   },
+   "reference": "in-house"
+  },
+  {
+   "id": "FB-012",
+   "key": "gallery",
+   "name": "Salon-hang gallery wall with museum label, teal",
+   "fonts": [
+    "Marcellus"
+   ],
+   "colours": [
+    "#143f45",
+    "#000",
+    "#1f5c63",
+    "#1a4e55",
+    "#d9a441",
+    "#a87620"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-012-gallery.webp",
+   "source": "source/FB-012-gallery.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Recraft AI: The Secret Startup That Quietly Outshined DALL·E and Midjourney",
+    "url": "https://scriptxeno.github.io/posts/secret-ai-model-crushed-dall-e/"
+   },
+   "reference": "Pinterest 'gallery wall frames flat illustration', 2026-12-17"
+  },
+  {
+   "id": "FB-013",
+   "key": "teletype",
+   "name": "Telegram form with pasted paper strips, slate",
+   "fonts": [
+    "Xanh Mono",
+    "Copse"
+   ],
+   "colours": [
+    "#c3a870",
+    "#5b6873",
+    "#e6cf9c",
+    "#7a4a26",
+    "#fbf8ee",
+    "#25232b"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-013-teletype.webp",
+   "source": "source/FB-013-teletype.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Operation Sindoor: Precision Strikes by Indian Armed Forces",
+    "url": "https://scriptxeno.github.io/operation-sindoor-7th-may/"
+   },
+   "reference": "in-house"
+  },
+  {
+   "id": "FB-014",
+   "key": "notice",
+   "name": "Flat skyline, 244 windows for 244 districts, red-orange",
+   "fonts": [
+    "Staatliches"
+   ],
+   "colours": [
+    "#4a5186",
+    "#e8553a",
+    "#1b1e3c",
+    "#2a2f5a",
+    "#ffe08a",
+    "#3c4272"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-014-notice.webp",
+   "source": "source/FB-014-notice.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Operation Abhyaas: India's Nationwide Civil Defence Mock Drill on May 7, 2025",
+    "url": "https://scriptxeno.github.io/posts/mock-drill-in-india-on-7th-may/"
+   },
+   "reference": "Pinterest 'civil defence public notice poster typography', 2026-12-17"
+  },
+  {
+   "id": "FB-015",
+   "key": "daypage",
+   "name": "Stacked ink ridgelines on stone grey",
+   "fonts": [
+    "Bitter"
+   ],
+   "colours": [
+    "#d9d7d0",
+    "#20211f"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-015-daypage.webp",
+   "source": "source/FB-015-daypage.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Operation Sindoor Day 2: Tensions Escalate Between India and Pakistan",
+    "url": "https://scriptxeno.github.io/operation-sindoor-day-2-8th-may/"
+   },
+   "reference": "in-house"
+  },
+  {
+   "id": "FB-016",
+   "key": "shelf",
+   "name": "Fluorescent supermarket shelf price card",
+   "fonts": [
+    "Dela Gothic One",
+    "Familjen Grotesk"
+   ],
+   "colours": [
+    "#3d63d8",
+    "#fff",
+    "#e9ecef",
+    "#c8ee1e",
+    "#a7ca0c",
+    "#15170f"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-016-shelf.webp",
+   "source": "source/FB-016-shelf.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Gemini Prompt Caching: Implicit vs Explicit, Cached Input Prices",
+    "url": "https://scriptxeno.github.io/google-gemini-api-implicit-caching/"
+   },
+   "reference": "Pinterest supermarket price tags, 2026-12-17"
+  },
+  {
+   "id": "FB-017",
+   "key": "banknote",
+   "name": "Guilloche banknote with red stamp",
+   "fonts": [
+    "Playfair Display SC",
+    "Playfair Display"
+   ],
+   "colours": [
+    "#e8ebdd",
+    "#2f6b52",
+    "#7ba58c",
+    "#6b4a86",
+    "#b39ac4",
+    "#1c2f27"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-017-banknote.webp",
+   "source": "source/FB-017-banknote.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Benchmark's $75M Manus AI Bet Faces U.S. Treasury Review",
+    "url": "https://scriptxeno.github.io/posts/chinese-startup-ai-manus-under-us-review/"
+   },
+   "reference": "Pinterest banknote guilloche, 2026-12-17"
+  },
+  {
+   "id": "FB-018",
+   "key": "coins",
+   "name": "Coin stacks to scale, lilac and copper",
+   "fonts": [
+    "Anek Latin"
+   ],
+   "colours": [
+    "#2b1b4a",
+    "#d8cdf0",
+    "#d9783c",
+    "#a94f1e",
+    "#f3a66f"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-018-coins.webp",
+   "source": "source/FB-018-coins.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "IMF Approves $1.4 Billion Climate Resilience Loan for Pakistan",
+    "url": "https://scriptxeno.github.io/posts/imf-approves-7-billion-loan-for-pakistan/"
+   },
+   "reference": "in-house"
+  },
+  {
+   "id": "FB-019",
+   "key": "tornpaper",
+   "name": "Torn sheet, headline ripped through, brick red",
+   "fonts": [
+    "Besley"
+   ],
+   "colours": [
+    "#8a3b34",
+    "#f7f4ec",
+    "#ffffff",
+    "#231f20",
+    "#d9d2c2",
+    "#e9e3d5"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-019-tornpaper.webp",
+   "source": "source/FB-019-tornpaper.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Pakistan Violates Ceasefire Agreement with India",
+    "url": "https://scriptxeno.github.io/posts/pakistan-violates-ceasefire-agreement/"
+   },
+   "reference": "Pinterest 'torn paper poster design minimal', 2026-12-17"
+  },
+  {
+   "id": "FB-020",
+   "key": "woodcut",
+   "name": "One-ink lino print, forest green on cream",
+   "fonts": [
+    "Grenze Gotisch"
+   ],
+   "colours": [
+    "#f1e7cf",
+    "#1f4d36"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-020-woodcut.webp",
+   "source": "source/FB-020-woodcut.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Superwood: The Next-Gen Wood Stronger Than Steel by InventWood",
+    "url": "https://scriptxeno.github.io/posts/next-gen-wood-stronger-than-wood/"
+   },
+   "reference": "Pinterest 'linocut tree poster print', 2026-12-17"
+  },
+  {
+   "id": "FB-021",
+   "key": "pricetag",
+   "name": "Orange price-gun stickers on a phone, stencil type",
+   "fonts": [
+    "Big Shoulders Stencil",
+    "Kumbh Sans"
+   ],
+   "colours": [
+    "#f2f2f0",
+    "#ff9a1f",
+    "#e07c00",
+    "#16161a",
+    "#2a2b31",
+    "#43454d"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-021-pricetag.webp",
+   "source": "source/FB-021-pricetag.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Apple's Upcoming iPhones May Get a Price Hike Amid Tariff Pressures and New Features",
+    "url": "https://scriptxeno.github.io/posts/upcoming-iphones-may-get-price-hike/"
+   },
+   "reference": "in-house"
+  },
+  {
+   "id": "FB-022",
+   "key": "carelabel",
+   "name": "Woven care label stitched on black strap",
+   "fonts": [
+    "Asap Condensed"
+   ],
+   "colours": [
+    "#2c3036",
+    "#23262b",
+    "#363b42",
+    "#f5f3ee",
+    "#1a1a1c",
+    "#b8ff3c"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-022-carelabel.webp",
+   "source": "source/FB-022-carelabel.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Whoop Faces Backlash Over Confusing Upgrade Policy for Whoop 5.0",
+    "url": "https://scriptxeno.github.io/posts/whoop-faces-backlash-over-upgrade-policy/"
+   },
+   "reference": "Pinterest 'garment care label graphic design', 2026-12-17"
+  },
+  {
+   "id": "FB-023",
+   "key": "container",
+   "name": "Shipping container doors",
+   "fonts": [
+    "Stardos Stencil"
+   ],
+   "colours": [
+    "#1f6a86",
+    "#17546b",
+    "#2c8099",
+    "#c9cfd0",
+    "#8d9698",
+    "#f3f1e8"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-023-container.webp",
+   "source": "source/FB-023-container.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "docker-mailserver: Self-Hosted, Full-Featured Mail Solution with Docker",
+    "url": "https://scriptxeno.github.io/posts/docker-mailserver-self-hosted-mail-server/"
+   },
+   "reference": "Pinterest shipping containers, 2026-12-17"
+  },
+  {
+   "id": "FB-024",
+   "key": "nutrition",
+   "name": "Nutrition facts panel and cereal loops on pink",
+   "fonts": [
+    "Inter Tight"
+   ],
+   "colours": [
+    "#ff6f91",
+    "#fff",
+    "#111",
+    "#ffd23f",
+    "#f2b705"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-024-nutrition.webp",
+   "source": "source/FB-024-nutrition.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "OpenAI Amplifies Transparency: Regularly Publishing AI Safety Test Outcomes",
+    "url": "https://scriptxeno.github.io/posts/openai-publish-safety-test-more-often/"
+   },
+   "reference": "Pinterest 'nutrition facts label graphic poster', 2026-12-17"
+  },
+  {
+   "id": "FB-025",
+   "key": "ticket",
+   "name": "Strip of art deco cinema tickets, peach on bottle green",
+   "fonts": [
+    "Limelight",
+    "Antic Slab"
+   ],
+   "colours": [
+    "#14342b",
+    "#f7c6a3",
+    "#ef8f6b",
+    "#7a1330"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-025-ticket.webp",
+   "source": "source/FB-025-ticket.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Moonvalley’s Meteoric Rise: How This AI Video Startup Is Rewriting the Rulebook on Generative Media",
+    "url": "https://scriptxeno.github.io/posts/ai-video-startu-lands-53M/"
+   },
+   "reference": "Pinterest 'vintage cinema ticket design', 2026-12-17"
+  },
+  {
+   "id": "FB-026",
+   "key": "redacted",
+   "name": "Redacted typewriter file",
+   "fonts": [
+    "Special Elite"
+   ],
+   "colours": [
+    "#eceae3",
+    "#17171a",
+    "#b3261e"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-026-redacted.webp",
+   "source": "source/FB-026-redacted.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Explore the Leaked LLM System Prompts Shaking the Industry",
+    "url": "https://scriptxeno.github.io/posts/leaked-llm-system-prompts/"
+   },
+   "reference": "Pinterest redacted documents, 2026-12-17"
+  },
+  {
+   "id": "FB-027",
+   "key": "magnets",
+   "name": "Alphabet fridge magnets and notes",
+   "fonts": [
+    "Titan One",
+    "Gochi Hand",
+    "Azeret Mono"
+   ],
+   "colours": [
+    "#aab6bb",
+    "#fff",
+    "#c9d1d4",
+    "#dfe5e8",
+    "#eef2f3",
+    "#b9c4c9"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-027-magnets.webp",
+   "source": "source/FB-027-magnets.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "AI Article Rewriter That Writes Like a Human in 2025",
+    "url": "https://scriptxeno.github.io/posts/ai-article-rewriter-that-writes-like-a-pro-in-2025/"
+   },
+   "reference": "Pinterest 'alphabet fridge magnets graphic design', 2026-12-17"
+  },
+  {
+   "id": "FB-028",
+   "key": "paperback",
+   "name": "Worn tri-band paperback",
+   "fonts": [
+    "Josefin Sans",
+    "Gelasio"
+   ],
+   "colours": [
+    "#d9c7dd",
+    "#6d2462",
+    "#541a4b",
+    "#f5ecd8",
+    "#e6d9bd",
+    "#cdbd9b"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-028-paperback.webp",
+   "source": "source/FB-028-paperback.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Gitingest: Convert GitHub Repos into AI-Ready Text Digests",
+    "url": "https://scriptxeno.github.io/posts/all-about-gitingest/"
+   },
+   "reference": "Pinterest Penguin tri-band covers, 2026-12-17"
+  },
+  {
+   "id": "FB-029",
+   "key": "shutter",
+   "name": "Shut shop front with taped notice",
+   "fonts": [
+    "Rozha One",
+    "Overlock"
+   ],
+   "colours": [
+    "#e8b89b",
+    "#fff",
+    "#e9d9a8",
+    "#f0c9b0",
+    "#8e2f4f",
+    "#6d203a"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-029-shutter.webp",
+   "source": "source/FB-029-shutter.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Whatever Happened to Von.dev, the Free AI Coding IDE?",
+    "url": "https://scriptxeno.github.io/posts/build-full-stack-apps-using-ai-von-dev/"
+   },
+   "reference": "Pinterest 'closed shop shutter illustration storefront', 2026-12-17"
+  },
+  {
+   "id": "FB-030",
+   "key": "billboard",
+   "name": "Desert billboard on an empty road",
+   "fonts": [
+    "Paytone One"
+   ],
+   "colours": [
+    "#8fd3d1",
+    "#fff0b8",
+    "#d9704a",
+    "#b9502f",
+    "#f1c27a",
+    "#4b4550"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-030-billboard.webp",
+   "source": "source/FB-030-billboard.html",
+   "skill_example": "skills/fussy-bowerbird/examples/billboard.html",
+   "used_on": {
+    "title": "Why Digital Marketing Is Essential for Business Growth in 2025",
+    "url": "https://scriptxeno.github.io/posts/why-you-need-digital-marketing-in-2025/"
+   },
+   "reference": "Pinterest 'roadside billboard illustration retro desert', 2026-12-17"
+  },
+  {
+   "id": "FB-031",
+   "key": "matchbox",
+   "name": "Indian matchbox label with a spent match",
+   "fonts": [
+    "Rammetto One",
+    "Rubik"
+   ],
+   "colours": [
+    "#14306b",
+    "#d92b1f",
+    "#f9c51c",
+    "#fdf0cf",
+    "#1c8a4a",
+    "#e8c58a"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-031-matchbox.webp",
+   "source": "source/FB-031-matchbox.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "ChatGPT Go Free in India: How to Claim 12 Months, Features and FAQ",
+    "url": "https://scriptxeno.github.io/posts/chatgpt-go-free-in-india/"
+   },
+   "reference": "Pinterest Indian matchboxes, 2026-12-17"
+  },
+  {
+   "id": "FB-032",
+   "key": "radio",
+   "name": "Transistor radio, cream on teal",
+   "fonts": [
+    "Gantari",
+    "Oleo Script"
+   ],
+   "colours": [
+    "#4a2c22",
+    "#3aa6a0",
+    "#f6e7cf",
+    "#e2cdaa",
+    "#ffe9b8",
+    "#e8412c"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-032-radio.webp",
+   "source": "source/FB-032-radio.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Openvibe Combines News and Social Media in One App",
+    "url": "https://scriptxeno.github.io/posts/openvibe-combines-news-and-social-media/"
+   },
+   "reference": "Pinterest 'vintage radio dial graphic design', 2026-12-17"
+  },
+  {
+   "id": "FB-033",
+   "key": "pigeonholes",
+   "name": "Mail sorting pigeonholes, stacks to scale",
+   "fonts": [
+    "Zilla Slab"
+   ],
+   "colours": [
+    "#fbf1dc",
+    "#cfe0ea",
+    "#f2dfba",
+    "#f7e9cf",
+    "#e9c9b8",
+    "#b9834a"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-033-pigeonholes.webp",
+   "source": "source/FB-033-pigeonholes.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Best Open-Source Bulk Email Senders on GitHub (Free, Self-Hosted)",
+    "url": "https://scriptxeno.github.io/posts/best-bulk-email-sender-free/"
+   },
+   "reference": "Pinterest mail pigeonholes, 2026-12-17"
+  },
+  {
+   "id": "FB-034",
+   "key": "antigravity",
+   "name": "Space-age travel poster",
+   "fonts": [
+    "Jost"
+   ],
+   "colours": [
+    "#12343b",
+    "#1c4a50",
+    "#f2a33a",
+    "#e8603c",
+    "#f7ead0",
+    "#58a39a"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-034-antigravity.webp",
+   "source": "source/FB-034-antigravity.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Google Antigravity: Is It a VS Code Fork? IDE, Extensions, Free Tier",
+    "url": "https://scriptxeno.github.io/posts/google-antigravity/"
+   },
+   "reference": "Pinterest space-age and Concorde posters, 2026-12-17"
+  },
+  {
+   "id": "FB-035",
+   "key": "warningpack",
+   "name": "Plain olive pack, 13 of 20 sticks shown as tax",
+   "fonts": [
+    "Pragati Narrow"
+   ],
+   "colours": [
+    "#7d0b14",
+    "#c9c3a5",
+    "#5d5b3f",
+    "#4a4831",
+    "#fbf9f2",
+    "#cf8f4e"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-035-warningpack.webp",
+   "source": "source/FB-035-warningpack.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Rising Cigarette Prices in India: Causes and Economic Impacts",
+    "url": "https://scriptxeno.github.io/posts/ricing-prices-of-cigarettes/"
+   },
+   "reference": "in-house"
+  },
+  {
+   "id": "FB-036",
+   "key": "clawmachine",
+   "name": "Arcade claw machine",
+   "fonts": [
+    "Bungee"
+   ],
+   "colours": [
+    "#ff5c8a",
+    "#d93d6b",
+    "#2b1a5c",
+    "#3a2579",
+    "#ffd23c",
+    "#35c7d8"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-036-clawmachine.webp",
+   "source": "source/FB-036-clawmachine.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "OpenClaw AI: The Autonomous AI Agent That Automates Your Life",
+    "url": "https://scriptxeno.github.io/posts/openclaw-ai-agent-automates-everything-for-free/"
+   },
+   "reference": "Pinterest claw machines, 2026-12-17"
+  },
+  {
+   "id": "FB-037",
+   "key": "specimen",
+   "name": "Entomology box with a tiny crab",
+   "fonts": [
+    "Bodoni Moda",
+    "Reenie Beanie"
+   ],
+   "colours": [
+    "#5e1509",
+    "#25221e",
+    "#2d2a26",
+    "#f3efe4",
+    "#c33a22",
+    "#fffdf6"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-037-specimen.webp",
+   "source": "source/FB-037-specimen.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "PicoClaw AI Assistant in Go – Ultra-Lightweight AI Agent for $10 Hardware (<10MB RAM)",
+    "url": "https://scriptxeno.github.io/posts/picoclaw-the-ultimate-lightweight-ai-agent/"
+   },
+   "reference": "Pinterest entomology boxes, 2026-12-17"
+  },
+  {
+   "id": "FB-038",
+   "key": "danger",
+   "name": "Enamel danger sign on corrugated steel",
+   "fonts": [
+    "Archivo Narrow"
+   ],
+   "colours": [
+    "#b3bbba",
+    "#c5cac8",
+    "#9aa3a2",
+    "#f7f5ee",
+    "#16161a",
+    "#cf1f25"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-038-danger.webp",
+   "source": "source/FB-038-danger.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Why OpenClaw Is a Security Risk - How to Use Agentic AI Safely (Defend, Configure, Detect)",
+    "url": "https://scriptxeno.github.io/posts/why-openclaw-is-dengerous/"
+   },
+   "reference": "Pinterest industrial warning labels, 2026-12-17"
+  },
+  {
+   "id": "FB-039",
+   "key": "pegboard",
+   "name": "Tool pegboard with painted outlines",
+   "fonts": [
+    "Bricolage Grotesque"
+   ],
+   "colours": [
+    "#e7ded0",
+    "#b5a78f",
+    "#23262b",
+    "#c5503a",
+    "#b9c3c8",
+    "#7d8a91"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-039-pegboard.webp",
+   "source": "source/FB-039-pegboard.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "7 Best Email Scraper Projects on GitHub, Compared (2026)",
+    "url": "https://scriptxeno.github.io/posts/best-email-scraper-projects-github/"
+   },
+   "reference": "Pinterest tool pegboards, 2026-12-17"
+  },
+  {
+   "id": "FB-040",
+   "key": "jukebox",
+   "name": "Jukebox title strips",
+   "fonts": [
+    "Courier Prime",
+    "Kaushan Script"
+   ],
+   "colours": [
+    "#5b5348",
+    "#16202c",
+    "#fff8e6",
+    "#d8303a",
+    "#2a8fb5",
+    "#1a1a1a"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-040-jukebox.webp",
+   "source": "source/FB-040-jukebox.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Best Trending GitHub Repositories in 2026: 15 Open-Source Projects Developers Are Watching",
+    "url": "https://scriptxeno.github.io/posts/best-trending-github-repositories-2026/"
+   },
+   "reference": "Pinterest jukebox strips, 2026-12-17"
+  },
+  {
+   "id": "FB-041",
+   "key": "groovy",
+   "name": "Seventies looping stripes",
+   "fonts": [
+    "Shrikhand"
+   ],
+   "colours": [
+    "#f7e6c4",
+    "#5b2a1a",
+    "#b8421f",
+    "#e87722",
+    "#f2ae2e",
+    "#2f7f79"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-041-groovy.webp",
+   "source": "source/FB-041-groovy.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "The Rise of Vibe Coding: How Small Teams Build Custom Apps for 70% Less",
+    "url": "https://scriptxeno.github.io/posts/vibe-coding-small-teams-custom-apps-2026/"
+   },
+   "reference": "Pinterest 70s groovy posters, 2026-12-17"
+  },
+  {
+   "id": "FB-042",
+   "key": "arches",
+   "name": "Rainbow arched doorways on a checked floor",
+   "fonts": [
+    "Grandstander"
+   ],
+   "colours": [
+    "#fff6cf",
+    "#fbd9c5",
+    "#2f6b4f",
+    "#fff3e4",
+    "#33203f",
+    "#f25f3a"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-042-arches.webp",
+   "source": "source/FB-042-arches.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Building Custom Portals with Low-Code: Launch Internal Tools 10x Faster",
+    "url": "https://scriptxeno.github.io/posts/building-custom-portals-with-low-code/"
+   },
+   "reference": "Pinterest 'coloured arches doorway illustration poster', 2026-12-17"
+  },
+  {
+   "id": "FB-043",
+   "key": "energylabel",
+   "name": "Energy rating label on royal blue",
+   "fonts": [
+    "Mukta"
+   ],
+   "colours": [
+    "#fff",
+    "#0b3c8c",
+    "#0c1a33",
+    "#0c9a4a",
+    "#5fb53a",
+    "#c9d32b"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-043-energylabel.webp",
+   "source": "source/FB-043-energylabel.html",
+   "skill_example": "skills/fussy-bowerbird/examples/energylabel.html",
+   "used_on": {
+    "title": "The Efficiency Edge: How Smart Technology Helps Small Businesses Reduce Costs in 2026",
+    "url": "https://scriptxeno.github.io/posts/smart-technology-operational-cost-reduction/"
+   },
+   "reference": "in-house"
+  },
+  {
+   "id": "FB-044",
+   "key": "bauhaus",
+   "name": "Bauhaus tile grid",
+   "fonts": [
+    "Lexend"
+   ],
+   "colours": [
+    "#efe9dc",
+    "#d83a26",
+    "#f2bd1d",
+    "#1f4fa0",
+    "#161616"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-044-bauhaus.webp",
+   "source": "source/FB-044-bauhaus.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Beyond Chatbots: Implementing Agentic AI in Your Small Business Workflow",
+    "url": "https://scriptxeno.github.io/posts/agentic-ai-small-business-workflows/"
+   },
+   "reference": "Pinterest Bauhaus posters, 2026-12-17"
+  },
+  {
+   "id": "FB-045",
+   "key": "constructivist",
+   "name": "Constructivist wedge poster",
+   "fonts": [
+    "Russo One"
+   ],
+   "colours": [
+    "#ece2cf",
+    "#c8281c",
+    "#141312",
+    "#8d8577"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-045-constructivist.webp",
+   "source": "source/FB-045-constructivist.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "OpenCode: The Open Source AI Agent Transforming Software Development",
+    "url": "https://scriptxeno.github.io/posts/opencode-open-source-ai-agent/"
+   },
+   "reference": "Pinterest constructivism, 2026-12-17"
+  },
+  {
+   "id": "FB-046",
+   "key": "zen",
+   "name": "Raked zen garden from above",
+   "fonts": [
+    "Zen Antique"
+   ],
+   "colours": [
+    "#000",
+    "#ebe2cf",
+    "#d8ccb4",
+    "#b9ab8e",
+    "#26241f",
+    "#6d7a3c"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-046-zen.webp",
+   "source": "source/FB-046-zen.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Claude Code + Opencode Zen: Cheaper Than Claude Max, Not Unlimited",
+    "url": "https://scriptxeno.github.io/posts/claude-code-unlimited-opencode-zen/"
+   },
+   "reference": "Pinterest zen gardens, 2026-12-17"
+  },
+  {
+   "id": "FB-047",
+   "key": "receipt",
+   "name": "Endless till receipt",
+   "fonts": [
+    "VT323"
+   ],
+   "colours": [
+    "#e4432b",
+    "#fbfaf5",
+    "#e9e6dc",
+    "#1c1b22",
+    "#5d5b66",
+    "#b62f1b"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-047-receipt.webp",
+   "source": "source/FB-047-receipt.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "The Runaway AI Agent Bill: Cost Controls to Set Before You Turn On Agent Mode",
+    "url": "https://scriptxeno.github.io/posts/ai-agent-runaway-cost-controls-checklist/"
+   },
+   "reference": "Pinterest receipts, 2026-12-17"
+  },
+  {
+   "id": "FB-048",
+   "key": "safetycard",
+   "name": "Airline safety card",
+   "fonts": [
+    "Overpass"
+   ],
+   "colours": [
+    "#fff",
+    "#2aa7b8",
+    "#f5f8f7",
+    "#10343d",
+    "#e9b58f",
+    "#ef7d32"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-048-safetycard.webp",
+   "source": "source/FB-048-safetycard.html",
+   "skill_example": "skills/fussy-bowerbird/examples/safetycard.html",
+   "used_on": {
+    "title": "Are AI browser agents like Comet and Atlas safe for small business use yet?",
+    "url": "https://scriptxeno.github.io/posts/ai-browser-agents-safe-for-small-business/"
+   },
+   "reference": "Pinterest airline safety cards, 2026-12-17"
+  },
+  {
+   "id": "FB-049",
+   "key": "fruit",
+   "name": "Fruit stickers on orange peel",
+   "fonts": [
+    "Chango",
+    "Lilita One",
+    "Pacifico",
+    "Oswald"
+   ],
+   "colours": [
+    "#c96f05",
+    "#f6a21b",
+    "#ee8d0d",
+    "#12653a",
+    "#cf2430",
+    "#fff6df"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-049-fruit.webp",
+   "source": "source/FB-049-fruit.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Best Free AI Coding Tools in 2026 for Solo Developers (No Credit Card Needed)",
+    "url": "https://scriptxeno.github.io/posts/best-free-ai-coding-tools-2026-solo-developers/"
+   },
+   "reference": "Pinterest fruit stickers, 2026-12-17"
+  },
+  {
+   "id": "FB-050",
+   "key": "xray",
+   "name": "Airport baggage X-ray",
+   "fonts": [
+    "Chakra Petch"
+   ],
+   "colours": [
+    "#4d5d69",
+    "#9ed29e",
+    "#f7fafb",
+    "#f08a24",
+    "#58b158",
+    "#2d6fc4"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-050-xray.webp",
+   "source": "source/FB-050-xray.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Best OpenClaw AgentSkills for Small Business Automation (Security-Checked)",
+    "url": "https://scriptxeno.github.io/posts/best-openclaw-agentskills-small-business-security-checked/"
+   },
+   "reference": "Pinterest X-ray luggage, 2026-12-17"
+  },
+  {
+   "id": "FB-051",
+   "key": "calculator",
+   "name": "Braun-style pocket calculator",
+   "fonts": [
+    "Schibsted Grotesk",
+    "Doto"
+   ],
+   "colours": [
+    "#f2f2ee",
+    "#1d1d1f",
+    "#dfe0dc",
+    "#0c0c0d",
+    "#3b3c40",
+    "#111"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-051-calculator.webp",
+   "source": "source/FB-051-calculator.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Claude Code + Opencode Zen Real-World Cost Calculator: What You'll Actually Pay",
+    "url": "https://scriptxeno.github.io/posts/claude-code-opencode-zen-cost-calculator/"
+   },
+   "reference": "Pinterest Braun calculators, 2026-12-17"
+  },
+  {
+   "id": "FB-052",
+   "key": "keys",
+   "name": "Motel key and house key",
+   "fonts": [
+    "Yellowtail",
+    "Outfit"
+   ],
+   "colours": [
+    "#f4b9a7",
+    "#e79c87",
+    "#0f7c7d",
+    "#0a5f61",
+    "#fff3df",
+    "#d9a336"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-052-keys.webp",
+   "source": "source/FB-052-keys.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Claude Cowork vs OpenClaw: Which One Actually Fits a Small Business",
+    "url": "https://scriptxeno.github.io/posts/claude-cowork-vs-openclaw-small-business/"
+   },
+   "reference": "Pinterest hotel key tags, 2026-12-17"
+  },
+  {
+   "id": "FB-053",
+   "key": "gauge",
+   "name": "Vintage fuel gauge on burgundy",
+   "fonts": [
+    "Saira Semi Condensed"
+   ],
+   "colours": [
+    "#f5b48f",
+    "#7c1f2b",
+    "#621722",
+    "#141414",
+    "#f2e6c9",
+    "#d8dad7"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-053-gauge.webp",
+   "source": "source/FB-053-gauge.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "GitHub Copilot Credits After the Sept 1 Drop: Team Costs",
+    "url": "https://scriptxeno.github.io/posts/github-copilot-promo-credits-drop-september-1/"
+   },
+   "reference": "Pinterest vintage gauges, 2026-12-17"
+  },
+  {
+   "id": "FB-054",
+   "key": "letterboard",
+   "name": "Diner letterboard",
+   "fonts": [
+    "Oswald"
+   ],
+   "colours": [
+    "#c79a5e",
+    "#17181b",
+    "#0b0c0e",
+    "#f7f6f1",
+    "#a67c44",
+    "#ffd23f"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-054-letterboard.webp",
+   "source": "source/FB-054-letterboard.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "GitHub Copilot vs Claude Code vs OpenCode for Small Teams: Which Is Worth Paying For?",
+    "url": "https://scriptxeno.github.io/posts/github-copilot-vs-claude-code-vs-opencode/"
+   },
+   "reference": "Pinterest letterboards, 2026-12-17"
+  },
+  {
+   "id": "FB-055",
+   "key": "flatpack",
+   "name": "Flat-pack assembly leaflet",
+   "fonts": [
+    "Instrument Sans"
+   ],
+   "colours": [
+    "#fdfdfb",
+    "#111",
+    "#ece9e2",
+    "#d9d5cb",
+    "#fff"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-055-flatpack.webp",
+   "source": "source/FB-055-flatpack.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "How I Run This Blog with Claude Code, a CLAUDE.md File, and a Custom MCP Server (Real Setup)",
+    "url": "https://scriptxeno.github.io/posts/how-i-run-this-blog-claude-code-mcp-server/"
+   },
+   "reference": "Pinterest IKEA manuals, 2026-12-17"
+  },
+  {
+   "id": "FB-056",
+   "key": "locks",
+   "name": "One door, six locks",
+   "fonts": [
+    "Gabarito"
+   ],
+   "colours": [
+    "#fff",
+    "#f3d9e0",
+    "#4b4fa8",
+    "#3c4090",
+    "#fbf6ee",
+    "#d9cfd0"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-056-locks.webp",
+   "source": "source/FB-056-locks.html",
+   "skill_example": "skills/fussy-bowerbird/examples/locks.html",
+   "used_on": {
+    "title": "The Indie Hacker's Vibe-Coding Security Checklist: What to Fix Before You Launch",
+    "url": "https://scriptxeno.github.io/posts/indie-hacker-vibe-coding-security-checklist/"
+   },
+   "reference": "Pinterest doors with locks, 2026-12-17"
+  },
+  {
+   "id": "FB-057",
+   "key": "calendar",
+   "name": "Chinese tear-off calendar",
+   "fonts": [
+    "Noto Serif SC"
+   ],
+   "colours": [
+    "#f6ead8",
+    "#e9dcc8",
+    "#0f5f46",
+    "#fdf3e7",
+    "#cf2318",
+    "#0f7a52"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-057-calendar.webp",
+   "source": "source/FB-057-calendar.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Kimi K3 and Kimi Code CLI: Is Moonshot's Free Coding Agent Worth a Look",
+    "url": "https://scriptxeno.github.io/posts/kimi-k3-kimi-code-cli-vs-claude-code/"
+   },
+   "reference": "Pinterest tear-off calendars, 2026-12-17"
+  },
+  {
+   "id": "FB-058",
+   "key": "badges",
+   "name": "Two hello-my-name-is badges on felt",
+   "fonts": [
+    "Nunito Sans",
+    "Permanent Marker"
+   ],
+   "colours": [
+    "#b9b4a9",
+    "#a9a498",
+    "#c8c3b8",
+    "#d62828",
+    "#1769c2",
+    "#fffefb"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-058-badges.webp",
+   "source": "source/FB-058-badges.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Microsoft Copilot Cowork vs Claude Cowork, Explained for Small Teams",
+    "url": "https://scriptxeno.github.io/posts/microsoft-copilot-cowork-vs-claude-cowork/"
+   },
+   "reference": "Pinterest hello my name is stickers, 2026-12-17"
+  },
+  {
+   "id": "FB-059",
+   "key": "switches",
+   "name": "Row of light switches",
+   "fonts": [
+    "Red Hat Display"
+   ],
+   "colours": [
+    "#f3df8e",
+    "#fffdf4",
+    "#d8c36c",
+    "#262216",
+    "#efe9d8",
+    "#cfc7b0"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-059-switches.webp",
+   "source": "source/FB-059-switches.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "n8n's August AI Agent Update: What's Actually Worth Turning On",
+    "url": "https://scriptxeno.github.io/posts/n8n-ai-agent-node-rebuild-august-2026/"
+   },
+   "reference": "Pinterest light switches, 2026-12-17"
+  },
+  {
+   "id": "FB-060",
+   "key": "transit",
+   "name": "Transit map",
+   "fonts": [
+    "Hanken Grotesk"
+   ],
+   "colours": [
+    "#fff",
+    "#101010",
+    "#fbfaf6",
+    "#ea4b71",
+    "#f28c1b",
+    "#0a7cc4"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-060-transit.webp",
+   "source": "source/FB-060-transit.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "n8n vs OpenClaw vs a Custom Agent: Choosing the Right Automation Backbone for Your Small Business",
+    "url": "https://scriptxeno.github.io/posts/n8n-vs-openclaw-vs-custom-agent/"
+   },
+   "reference": "Pinterest Vignelli subway map, 2026-12-17"
+  },
+  {
+   "id": "FB-061",
+   "key": "tube",
+   "name": "Patched inner tube",
+   "fonts": [
+    "Anybody"
+   ],
+   "colours": [
+    "#9fd8cb",
+    "#86c8ba",
+    "#23262a",
+    "#3a3f45",
+    "#5b636b",
+    "#f0692b"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-061-tube.webp",
+   "source": "source/FB-061-tube.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "OpenClaw 2026.8.1: What the New Security Hardening Actually Fixes",
+    "url": "https://scriptxeno.github.io/posts/openclaw-2026-8-1-security-update/"
+   },
+   "reference": "Pinterest vintage bandage tins, 2026-12-17"
+  },
+  {
+   "id": "FB-062",
+   "key": "burger",
+   "name": "Exploded burger",
+   "fonts": [
+    "Bagel Fat One"
+   ],
+   "colours": [
+    "#cdbdf2",
+    "#2a1640",
+    "#e79a3c",
+    "#f7d79a",
+    "#69b53c",
+    "#6b3320"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-062-burger.webp",
+   "source": "source/FB-062-burger.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "How Much Does It Actually Cost to Run OpenClaw for a Small Business? A Real Budget Breakdown",
+    "url": "https://scriptxeno.github.io/posts/openclaw-small-business-cost-breakdown/"
+   },
+   "reference": "Pinterest exploded burgers, 2026-12-17"
+  },
+  {
+   "id": "FB-063",
+   "key": "cards",
+   "name": "Playing cards on navy",
+   "fonts": [
+    "Playfair Display"
+   ],
+   "colours": [
+    "#d9d3c4",
+    "#1e3f7d",
+    "#183468",
+    "#fffdf6",
+    "#17181a",
+    "#c9603c"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-063-cards.webp",
+   "source": "source/FB-063-cards.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "OpenClaw vs Claude Code vs OpenCode: Which Should Actually Run Your Workflow?",
+    "url": "https://scriptxeno.github.io/posts/openclaw-vs-claude-code-vs-opencode/"
+   },
+   "reference": "Pinterest playing cards, 2026-12-17"
+  },
+  {
+   "id": "FB-064",
+   "key": "boxing",
+   "name": "Fight-night poster",
+   "fonts": [
+    "Anton",
+    "Alfa Slab One"
+   ],
+   "colours": [
+    "#f3c62f",
+    "#d4281c",
+    "#1d3f8f",
+    "#191512",
+    "#fbf1d4"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-064-boxing.webp",
+   "source": "source/FB-064-boxing.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Self-Hosting an AI Agent on $10 Hardware: PicoClaw vs OpenClaw on a Raspberry Pi",
+    "url": "https://scriptxeno.github.io/posts/picoclaw-vs-openclaw-raspberry-pi-hardware/"
+   },
+   "reference": "Pinterest boxing posters, 2026-12-17"
+  },
+  {
+   "id": "FB-065",
+   "key": "ransom",
+   "name": "Ransom note letters",
+   "fonts": [
+    "Abril Fatface",
+    "Bebas Neue",
+    "Rubik Mono One",
+    "Anton",
+    "Ultra",
+    "Lobster",
+    "Archivo Black",
+    "Rozha One",
+    "Courier Prime",
+    "Playfair Display"
+   ],
+   "colours": [
+    "#a5a198",
+    "#111",
+    "#fff",
+    "#f1e3c6",
+    "#22303f",
+    "#f5cd2a"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-065-ransom.webp",
+   "source": "source/FB-065-ransom.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "The skills.sh Credential Theft Campaign: What to Check on Your Machine Right Now",
+    "url": "https://scriptxeno.github.io/posts/skills-sh-credential-theft-campaign-checklist/"
+   },
+   "reference": "Pinterest ransom notes, 2026-12-17"
+  },
+  {
+   "id": "FB-066",
+   "key": "diecut",
+   "name": "Die-cut paper layers in pinks",
+   "fonts": [
+    "Familjen Grotesk"
+   ],
+   "colours": [
+    "#f4f0e8",
+    "#1d0f33",
+    "#ffb3c7",
+    "#ff5d8f",
+    "#c22a7a",
+    "#6f1d73"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-066-diecut.webp",
+   "source": "source/FB-066-diecut.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "SpaceX Owns Cursor (Now Grok Build): Was Its Security Hole Ever Fixed?",
+    "url": "https://scriptxeno.github.io/posts/spacex-cursor-acquisition-unpatched-vulnerability/"
+   },
+   "reference": "Pinterest die-cut paper layers, 2026-12-17"
+  },
+  {
+   "id": "FB-067",
+   "key": "opart",
+   "name": "Op art bulge",
+   "fonts": [
+    "Unbounded"
+   ],
+   "colours": [
+    "#fff",
+    "#0b0b0b",
+    "#ff2e1f",
+    "#000",
+    "#00161b",
+    "#69ff00"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-067-opart.webp",
+   "source": "source/FB-067-opart.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "MailGrab v2.0.0: A Concurrent Crawler With an MCP Server for AI Coding Agents",
+    "url": "https://scriptxeno.github.io/posts/mailgrab-v2-mcp-server-ai-coding-agents/"
+   },
+   "reference": "Pinterest op art, 2026-12-17"
+  },
+  {
+   "id": "FB-068",
+   "key": "envelope",
+   "name": "Security envelope linings",
+   "fonts": [
+    "Libre Franklin"
+   ],
+   "colours": [
+    "#eceae4",
+    "#f4f1ea",
+    "#2b4fa3",
+    "#1f3a6e",
+    "#5f86c9",
+    "#3c4148"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-068-envelope.webp",
+   "source": "source/FB-068-envelope.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "How to Self-Host an Open-Source Bulk Email Sender With BillionMail",
+    "url": "https://scriptxeno.github.io/posts/self-host-billionmail-bulk-email-guide/"
+   },
+   "reference": "Pinterest security envelopes, 2026-12-17"
+  },
+  {
+   "id": "FB-069",
+   "key": "rosettes",
+   "name": "County fair rosettes on gingham",
+   "fonts": [
+    "Chonburi",
+    "Cabin"
+   ],
+   "colours": [
+    "#fbf7ee",
+    "#bfe0c8",
+    "#1d4fa3",
+    "#163c7d",
+    "#c92a2a",
+    "#9a1c1c"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-069-rosettes.webp",
+   "source": "source/FB-069-rosettes.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Best AI Coding Assistants in 2026: Compared and Ranked",
+    "url": "https://scriptxeno.github.io/posts/best-ai-coding-assistants-2026-tested-and-ranked/"
+   },
+   "reference": "Pinterest rosettes, 2026-12-17"
+  },
+  {
+   "id": "FB-070",
+   "key": "comic",
+   "name": "Pop art comic panel",
+   "fonts": [
+    "Bangers"
+   ],
+   "colours": [
+    "#ffe11a",
+    "#ff2f92",
+    "#17b5e8",
+    "#101010",
+    "#fff",
+    "#0c6f93"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-070-comic.webp",
+   "source": "source/FB-070-comic.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "/brag: The Claude Code Skill That Makes Your Project's Launch Video For You",
+    "url": "https://scriptxeno.github.io/posts/brag-claude-code-launch-video-skill/"
+   },
+   "reference": "Pinterest pop-art megaphones, 2026-12-17"
+  },
+  {
+   "id": "FB-071",
+   "key": "tennis",
+   "name": "Tennis court from above",
+   "fonts": [
+    "Sora"
+   ],
+   "colours": [
+    "#fff",
+    "#3f8f5f",
+    "#2a5fae",
+    "#dcf03a",
+    "#1f4b8c",
+    "#0d2340"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-071-tennis.webp",
+   "source": "source/FB-071-tennis.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Cursor vs Claude Code: A Real Head-to-Head Comparison (2026)",
+    "url": "https://scriptxeno.github.io/posts/cursor-vs-claude-code-comparison/"
+   },
+   "reference": "Pinterest tennis courts, 2026-12-17"
+  },
+  {
+   "id": "FB-072",
+   "key": "foldmap",
+   "name": "Folded city map",
+   "fonts": [
+    "Figtree"
+   ],
+   "colours": [
+    "#d98f25",
+    "#fff",
+    "#2a2540",
+    "#fffdf7",
+    "#3a3550",
+    "#f2ead6"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-072-foldmap.webp",
+   "source": "source/FB-072-foldmap.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "Google Maps Scraper Kit: What 673 Stars, 3 Open PRs, and Google's ToS Actually Mean",
+    "url": "https://scriptxeno.github.io/posts/google-maps-scraper-kit-claude-code-review/"
+   },
+   "reference": "Pinterest folded topographic maps, 2026-12-17"
+  },
+  {
+   "id": "FB-073",
+   "key": "recipe",
+   "name": "Recipe card with a pot",
+   "fonts": [
+    "Special Elite",
+    "Sansita Swashed"
+   ],
+   "colours": [
+    "#f08f7e",
+    "#f6b3a5",
+    "#4fb3ab",
+    "#fff9ea",
+    "#a9cfd6",
+    "#d8443a"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-073-recipe.webp",
+   "source": "source/FB-073-recipe.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "How to Self-Host n8n: A Real Installation Guide (Docker, 2026)",
+    "url": "https://scriptxeno.github.io/posts/how-to-self-host-n8n-installation-guide/"
+   },
+   "reference": "Pinterest retro recipe cards, 2026-12-17"
+  },
+  {
+   "id": "FB-074",
+   "key": "film",
+   "name": "35mm contact strips",
+   "fonts": [
+    "Syne",
+    "B612 Mono"
+   ],
+   "colours": [
+    "#2a2a2a",
+    "#131313",
+    "#d9482b",
+    "#f9e3c2",
+    "#f2efe8",
+    "#2c6e63"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-074-film.webp",
+   "source": "source/FB-074-film.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "HyperFrames: HeyGen's Open-Source Bet That AI Agents Should Direct Your Videos, Not Just Generate Them",
+    "url": "https://scriptxeno.github.io/posts/hyperframes-heygen-html-to-video-ai-agents/"
+   },
+   "reference": "Pinterest film contact sheets, 2026-12-17"
+  },
+  {
+   "id": "FB-075",
+   "key": "laundromat",
+   "name": "Coin-op washers",
+   "fonts": [
+    "Baloo 2"
+   ],
+   "colours": [
+    "#fff",
+    "#ff9c73",
+    "#f58a5e",
+    "#fffaf2",
+    "#dfd6c8",
+    "#26203a"
+   ],
+   "size": "1200x630",
+   "sample": "samples/FB-075-laundromat.webp",
+   "source": "source/FB-075-laundromat.html",
+   "skill_example": null,
+   "used_on": {
+    "title": "n8n vs Zapier vs Make (Integromat): Which Should You Actually Use in 2026",
+    "url": "https://scriptxeno.github.io/posts/n8n-vs-zapier-vs-make-comparison/"
+   },
+   "reference": "Pinterest laundromats, 2026-12-17"
+  }
+ ]
+}

@@ -12,6 +12,8 @@ A male satin bowerbird decorates his bower with blue things he has collected. Th
 
 These are 12 of the 68 covers we redrew for [ScriptXeno](https://scriptxeno.github.io) in December 2026. The rules in the skill are what we learned doing it.
 
+**[See all of them in the gallery](gallery/GALLERY.md).** Every design has an ID (`FB-001` to `FB-075`), a name, its fonts and colours, a sample, the HTML source and the post it was made for. `gallery/catalog.json` has the same for scripts. Ask your agent for "a cover in the style of FB-012" and it borrows that layout for a new object.
+
 ## What it does
 
 - **One story, one object.** A post on runaway costs becomes a till receipt. A post on security becomes a row of door locks. The skill has a list of ideas for when you are stuck.
@@ -82,7 +84,7 @@ So: about the same time for one cover, about half the time for a batch once the 
 
 It is also light on tokens:
 
-- `SKILL.md` is 3.4 KB. The main instruction files of those six skills run from 5.5 to 26 KB.
+- `SKILL.md` is 3.7 KB. The main instruction files of those six skills run from 5.5 to 26 KB.
 - A check prints one line per kind of fault. The report on all 68 covers was 5 KB.
 - The agent looks at the picture after the check is clean, and at the 800 px copy, so it spends fewer image tokens on faults a program can find.
 

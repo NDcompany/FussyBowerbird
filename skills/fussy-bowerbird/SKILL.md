@@ -32,3 +32,4 @@ For many covers, finish steps 1 to 4 for all of them, then pass every file to on
 - Sober news gets a sober cover. No jokes on deaths, war, illness or job losses.
 - No real people. Use a company's real mark only when the post is about that company, unaltered, from its own site or Simple Icons. Never draw one from memory.
 - A word inside a shape gets `data-in="id-of-the-shape"`, so the check can tell when it spills out.
+- The user may name a gallery design by ID, such as `FB-012`. Find it in https://raw.githubusercontent.com/NDcompany/FussyBowerbird/main/gallery/catalog.json, open its `source`, and borrow its layout and type pairing. The object, words and colours stay new.

@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@700&family=Spectral:wght@400;500&family=Libre+Franklin:wght@500&display=block"><style>*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:630px;overflow:clip;background:var(--paper)}
+.mk{display:inline-flex;align-items:center}.mk svg{display:block}
+
+:root{--paper:oklch(94% .011 92);--paper-2:oklch(90.5% .015 88);--ink:oklch(17% .012 60);--muted:oklch(46% .014 60);
+ --rule:oklch(68% .016 75);--rule-2:oklch(34% .012 60);--brick:oklch(44% .13 32);
+ --display:"Zilla Slab",serif;--body:"Spectral",serif;--agate:"Libre Franklin",sans-serif}
+body{color:var(--ink);font-family:var(--body)}
+.mast{position:absolute;left:48px;right:48px;top:30px;display:grid;grid-template-columns:1fr auto 1fr;align-items:end;padding-bottom:10px}
+.mast .l,.mast .r{font:500 15px var(--body);color:var(--muted)}.mast .r{text-align:right}
+.mast .t{font:700 58px/1 var(--display);letter-spacing:-.02em;display:flex;align-items:center;gap:14px}
+.dbl{position:absolute;left:48px;right:48px;height:4px;border-top:1px solid var(--rule-2);border-bottom:1px solid var(--rule-2)}
+h1{position:absolute;left:48px;right:48px;top:128px;font:700 50px/1.05 var(--display);letter-spacing:-.02em}
+.cols{position:absolute;left:48px;right:48px;top:262px;bottom:34px;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.25fr) minmax(0,1fr)}
+.col{padding:0 22px;border-left:1px solid var(--rule)}.col:first-child{padding-left:0;border-left:0}.col:last-child{padding-right:0}
+.kick{font:500 15px var(--body);color:var(--muted);padding-bottom:8px;border-bottom:1px solid var(--rule);margin-bottom:6px}
+.box b{display:block;font:700 46px/1 var(--display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.box span{display:block;font:400 15.5px/1.3 var(--body);margin:4px 0 12px}
+.box .brick{color:var(--brick)}
+.li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;border-bottom:1px solid var(--rule);padding:6px 0}
+.li .n{font:700 19px var(--display)}.li .d{font:400 13.5px var(--body);color:var(--muted);display:block}
+.li .s{font:500 16px var(--agate);font-variant-numeric:tabular-nums}
+.bars{display:flex;align-items:flex-end;gap:18px;height:190px;margin-top:10px;border-bottom:1px solid var(--rule-2)}
+.bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bar i{display:block;width:100%;background:var(--ink)}
+.bar em{font:500 15px var(--agate);font-style:normal;margin-bottom:6px;font-variant-numeric:tabular-nums}
+.bl{display:flex;gap:18px;margin-top:6px}.bl span{flex:1;text-align:center;font:500 14px var(--body);color:var(--muted)}
+.note{font:400 14px/1.35 var(--body);color:var(--muted);margin-top:12px}
+</style></head><body><div class="mast"><span class="l">Fall 2026 edition</span><span class="t"><span class="mk" style=""><svg width="46" height="46" fill="var(--ink)" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span>Trending repos</span><span class="r">30 November 2026</span></div>
+<div class="dbl" style="top:104px"></div>
+<h1>11,223 new GitHub repos passed 100 stars this fall. I checked the top 300.</h1>
+<div class="dbl" style="top:246px"></div>
+<div class="cols">
+ <div class="col box"><div class="kick">The season in numbers</div><b>11,223</b><span>new public repos with 100+ stars</span><b class="brick">103</b><span>of the top 300 failed my activity check</span><b>60</b><span>passed 10,000 stars</span></div>
+ <div class="col"><div class="kick">Most-starred picks, stars on 30 Nov</div><div class="li"><span><span class="n">PhotoCraft</span><span class="d">Photoshop-style editor in Rust</span></span><span class="s">82,269</span></div><div class="li"><span><span class="n">CleanYourTV</span><span class="d">Debloats Android TV</span></span><span class="s">62,083</span></div><div class="li"><span><span class="n">Strata</span><span class="d">Large models on your own PC</span></span><span class="s">49,374</span></div><div class="li"><span><span class="n">magpie</span><span class="d">One pool for all your AI plans</span></span><span class="s">43,590</span></div><div class="li"><span><span class="n">Laya</span><span class="d">Typed decisions for agents</span></span><span class="s">36,072</span></div></div>
+ <div class="col"><div class="kick">New repos by month</div><div class="bars"><div class="bar"><em>2,915</em><i style="height:100px"></i></div><div class="bar"><em>3,914</em><i style="height:134px"></i></div><div class="bar"><em>4,394</em><i style="height:150px"></i></div></div><div class="bl"><span>Sep</span><span>Oct</span><span>Nov</span></div><div class="note">November leads, despite the least time to collect.</div></div>
+</div></body></html>
