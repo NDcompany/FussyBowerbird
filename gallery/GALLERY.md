@@ -1,6 +1,6 @@
 # Gallery
 
-Every cover below was made with FussyBowerbird for [ScriptXeno](https://scriptxeno.github.io): 75 designs, each with its own ID.
+Every cover below was made in-house with FussyBowerbird for our publication [ScriptXeno](https://scriptxeno.github.io): 75 designs, each with its own ID.
 Use the ID to talk about a design ("a cover in the style of FB-012"), open its `source/` HTML to see how it is built, or read `catalog.json` from a script.
 
 Each entry gives the ID, name, object, fonts, main colours, a sample image, the HTML source and the post it was made for.

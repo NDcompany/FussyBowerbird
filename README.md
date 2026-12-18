@@ -1,68 +1,90 @@
-<p align="center"><img src="assets/logo/logo-256.png" alt="FussyBowerbird: an engraved crested bowerbird holding a button, on violet" width="180" height="180"></p>
+<p align="center"><img src="assets/logo/logo-256.png" alt="FussyBowerbird: an engraved crested bowerbird holding a button, on violet" width="160" height="160"></p>
 
-# FussyBowerbird
+<h1 align="center">FussyBowerbird</h1>
 
-FussyBowerbird is an agent skill and a small Rust program for making blog covers and share images that never repeat. Your coding agent picks a real object from the story, draws the cover around it in HTML and SVG, and the program turns it into an image, checks it for mistakes and remembers it.
+<p align="center"><strong>Blog covers and share images that never repeat, made by your coding agent and checked by a fast Rust CLI.</strong></p>
 
-![A collector's tray of blue objects, with an empty space marked "your next one"](assets/hero.webp)
+<p align="center">
+  <a href="https://github.com/NDcompany/FussyBowerbird/actions/workflows/ci.yml"><img src="https://github.com/NDcompany/FussyBowerbird/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/NDcompany/FussyBowerbird/releases/latest"><img src="https://img.shields.io/github/v/release/NDcompany/FussyBowerbird" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-blue" alt="MIT licence"></a>
+  <a href="https://github.com/NDcompany/FussyBowerbird/wiki"><img src="https://img.shields.io/badge/docs-wiki-8a5cf6" alt="Wiki"></a>
+</p>
 
-A male satin bowerbird decorates his bower with blue things he has collected. This does the same for covers.
+<p align="center"><img src="assets/hero.webp" alt="A collector's tray of blue objects, with an empty space marked 'your next one'" width="820"></p>
 
-![Twelve covers made this way, each built from a different object](assets/gallery.webp)
+FussyBowerbird is the cover pipeline we built at [N&D Co.](https://ndcompany.in) for our own publications. It ran in-house on every cover we shipped, and we have now released it as open source.
 
-These are 12 of the 68 covers we redrew for [ScriptXeno](https://scriptxeno.github.io) in December 2026. The rules in the skill are what we learned doing it.
+It has two parts:
 
-**[See all of them in the gallery](gallery/GALLERY.md).** Every design has an ID (`FB-001` to `FB-075`), a name, its fonts and colours, a sample, the HTML source and the post it was made for. `gallery/catalog.json` has the same for scripts. Ask your agent for "a cover in the style of FB-012" and it borrows that layout for a new object.
+- **An agent skill** that tells Claude Code, Codex, OpenCode and other coding agents how to design a cover: pick one real object from the story and build the image around it in plain HTML and SVG.
+- **A Rust CLI** that renders the cover with headless Chrome, checks it for layout faults, refuses repeats and builds a sign-off page.
 
-## What it does
+No image model, no API key and no templates. Every cover is an editable file in your repo.
 
-- **One story, one object.** A post on runaway costs becomes a till receipt. A post on security becomes a row of door locks. The skill has a list of ideas for when you are stuck.
-- **It remembers.** `covers.json` holds the object, faces and colours of every cover. Using an object twice is refused, and a cover with the same colours and headline face as an old one fails the check.
-- **It reads the picture for you.** The check runs inside the page and names each fault: words cut off, hidden, overlapping or spilling out of their label, a font that did not load, text too small or too pale.
-- **You approve.** `preview` builds one page with every cover on it and tick boxes for the ones to change.
+## Why
 
-No image model, no API key and no design templates. Covers are plain files you can edit.
+Generated covers drift towards the same look: the same gradient, the same robot, the same headline face. Hand-made ones break in quieter ways: a word cut off at the edge, a label hidden behind a shape, a web font that never loaded. FussyBowerbird handles both. The skill keeps every design different, and the CLI catches the faults before anyone sees them.
 
-## Install
+## Features
 
-You need Chrome, Chromium or Edge. Then the program:
+| | |
+|---|---|
+| **One story, one object** | A post on runaway API costs becomes a till receipt; a post on security becomes a row of door locks. The skill includes an idea list for when the agent is stuck. |
+| **Never repeats** | `covers.json` records the object, fonts and colours of every cover. A reused object is refused, and a cover that shares its palette and headline face with an earlier one fails the check. |
+| **Layout check** | Runs inside the rendered page and names each fault: text cut off, covered, overlapping or spilling out of its label, a font that failed to load, type too small or too pale. |
+| **Sign-off page** | `preview` puts every cover on one page with tick boxes and copies your answer in a form the agent can act on. |
+| **CI-ready** | Exit codes 0 (clean), 1 (needs fixing) and 2 (error), plus `--json` output. |
+| **75-design gallery** | Each design has an ID, name, fonts, colours, sample and HTML source. Ask for "a cover in the style of FB-012" and the agent borrows that layout for a new object. |
+
+<p align="center"><img src="assets/gallery.webp" alt="Twelve covers made with FussyBowerbird, each built around a different object" width="820"></p>
+
+<p align="center"><a href="gallery/GALLERY.md"><strong>Browse the gallery</strong></a> · <code>gallery/catalog.json</code> for scripts</p>
+
+## Quick start
+
+You need Chrome, Chromium or Edge.
+
+**1. Install the CLI**
 
 ```sh
-cargo install --git https://github.com/NDcompany/FussyBowerbird
+cargo install --git https://github.com/NDcompany/FussyBowerbird --locked
 ```
 
-or download it from [Releases](https://github.com/NDcompany/FussyBowerbird/releases) and put it on your PATH.
+Or download a prebuilt binary for Windows, macOS (Intel and Apple silicon) or Linux (x86-64 and ARM64) from [Releases](https://github.com/NDcompany/FussyBowerbird/releases) and put it on your `PATH`.
 
-Then the skill. For most agents:
+**2. Add the skill to your agent**
 
 ```sh
 npx skills add NDcompany/FussyBowerbird
 ```
 
-For Claude Code as a plugin:
+Claude Code users can install it as a plugin instead:
 
 ```
 /plugin marketplace add NDcompany/FussyBowerbird
 /plugin install fussy-bowerbird@fussy-bowerbird
 ```
 
-Now ask your agent: *"Make a cover for posts/my-post.md."*
+**3. Ask for a cover**
 
-The [wiki](https://github.com/NDcompany/FussyBowerbird/wiki) has a full run with screenshots, every command and check rule, and troubleshooting.
+> Make a cover for posts/my-post.md.
 
-## The program on its own
+The agent designs the cover, renders it, fixes whatever the check reports and logs it. The [wiki](https://github.com/NDcompany/FussyBowerbird/wiki) walks through a full run with screenshots.
+
+## CLI
 
 ```sh
-fussybowerbird render cover.html          # covers/cover.webp and covers/cover-800w.webp, then the check
-fussybowerbird check *.html               # only the check; --json for scripts
-fussybowerbird used receipt               # has anyone had a receipt? prints "free" if not
+fussybowerbird render cover.html          # covers/cover.webp + covers/cover-800w.webp, then the check
+fussybowerbird check *.html               # check only; add --json for scripts
+fussybowerbird used receipt               # has this object been used? prints "free" if not
 fussybowerbird log cover.html --object "till receipt" --reference "none"
-fussybowerbird preview covers             # one page for sign-off
+fussybowerbird preview covers             # one sign-off page for a batch
 ```
 
-Other sizes: `--size 1080x1080`. Add `--png` to `render` for a PNG at twice the size. It exits with 0 when clean, 1 when something needs fixing and 2 on an error, so it works in CI.
+Options: `--size 1080x1080` for other formats, `--png` on `render` for a PNG at twice the size.
 
-A report looks like this:
+A report reads like this:
 
 ```
 receipt: 2 to fix, 1 to look at
@@ -70,11 +92,11 @@ receipt: 2 to fix, 1 to look at
   WARN small: "thank you" 14px type will be unreadable on a card
 ```
 
-If it was meant, say so on the element: `data-bleed`, `data-covered`, `data-crosses` or `data-ignore`. Put `data-in="label"` on words that must stay inside the shape with that id.
+When a fault is intended, mark the element with `data-bleed`, `data-covered`, `data-crosses` or `data-ignore`. Add `data-in="label"` to text that must stay inside the shape with that id. Every rule and threshold is listed on the wiki page [The check](https://github.com/NDcompany/FussyBowerbird/wiki/The-check).
 
-## Speed, memory and tokens
+## Performance
 
-Measured on 17 December 2026 on Windows 10 against a short [Playwright](https://playwright.dev) script that opens the same files in one browser and saves a PNG of each. Playwright took the screenshots in four of the six public cover skills we read. Both used the same headless Chromium build. Our times include the checks and two WebP files per cover. Each figure is the median of five runs; memory is the peak of the whole process tree, browser included.
+Measured on Windows 10 against a minimal [Playwright](https://playwright.dev) script that opens the same files in one browser and saves a PNG of each, which is how four of the six public cover skills we read take their screenshots. Both used the same headless Chromium build. FussyBowerbird's times include the full check and two WebP files per cover. Medians of five runs; memory is the peak of the whole process tree, browser included.
 
 | Covers | FussyBowerbird, first run | FussyBowerbird, fonts cached | Playwright script |
 |---|---|---|---|
@@ -82,20 +104,20 @@ Measured on 17 December 2026 on Windows 10 against a short [Playwright](https://
 | 10 | 4.7 s, 159 MB | 2.7 s, 172 MB | 5.0 s, 325 MB |
 | 68 | 23.2 s, 287 MB | 12.4 s, 301 MB | 23.7 s, 505 MB |
 
-So: about the same time for one cover, about half the time for a batch once the fonts are on disk, and 40 to 58% less memory. With ordinary Chrome in place of `chrome-headless-shell` it needs more memory; `npx @puppeteer/browsers install chrome-headless-shell` gets the small one, and `CHROME` can point to it. Repeat the measurement on Windows with `cargo run --release --example peak -- <command>`.
+About the same time for one cover, roughly half the time for a batch once fonts are cached, and 40 to 58% less memory. For the smallest footprint, install `chrome-headless-shell` (`npx @puppeteer/browsers install chrome-headless-shell`) and point the `CHROME` variable at it. Reproduce with `cargo run --release --example peak -- <command>`.
 
-It is also light on tokens:
-
-- `SKILL.md` is 3.7 KB. The main instruction files of those six skills run from 5.5 to 26 KB.
-- A check prints one line per kind of fault. The report on all 68 covers was 5 KB.
-- The agent looks at the picture after the check is clean, and at the 800 px copy, so it spends fewer image tokens on faults a program can find.
+It is light on agent tokens too. `SKILL.md` is 3.7 KB, against 5.5 to 26 KB for those six skills. The check prints one line per kind of fault (5 KB for a 68-cover batch). The agent only looks at the image once the check is clean, so it doesn't spend image tokens on faults the CLI can find.
 
 ## Limits
 
-- The check reads live text. Words turned into outlines or sitting inside a picture are invisible to it.
-- It finds faults, not bad taste. Look at the cover.
-- Web fonts need a connection the first time.
+- The check reads live text. Text converted to outlines or baked into an image is invisible to it.
+- It finds layout faults, not bad taste. Look at the result.
+- Web fonts need a network connection the first time they are used.
 
-## Who makes it
+## Contributing
 
-FussyBowerbird belongs to [N&D Co.](https://ndcompany.in) and is built with [ScriptXeno](https://github.com/ScriptXeno) and [oceanofanything](https://github.com/OCEANOFANYTHING). MIT licence. Brand marks shown in covers belong to their owners.
+Issues and pull requests are welcome. `cargo test` runs the suite. Please open an issue before large changes.
+
+## Licence and credits
+
+MIT. FussyBowerbird is owned by [N&D Co.](https://ndcompany.in) and built with [ScriptXeno](https://github.com/ScriptXeno) and [oceanofanything](https://github.com/OCEANOFANYTHING). Brand marks that appear inside sample covers belong to their owners.
