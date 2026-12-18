@@ -1,7 +1,16 @@
 {
   "name": "fussy-bowerbird",
-  "owner": { "name": "N&D Co." },
+  "owner": {
+    "name": "N&D Co."
+  },
+  "metadata": {
+    "description": "FussyBowerbird by N&D Co.: one-off blog covers built from a real object in the story, checked for cut or hidden words, never repeated."
+  },
   "plugins": [
-    { "name": "fussy-bowerbird", "source": "./", "description": "Cover images that never repeat." }
+    {
+      "name": "fussy-bowerbird",
+      "source": "./",
+      "description": "Cover images that never repeat."
+    }
   ]
 }
