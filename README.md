@@ -48,6 +48,8 @@ For Claude Code as a plugin:
 
 Now ask your agent: *"Make a cover for posts/my-post.md."*
 
+The [wiki](https://github.com/NDcompany/FussyBowerbird/wiki) has a full run with screenshots, every command and check rule, and troubleshooting.
+
 ## The program on its own
 
 ```sh
