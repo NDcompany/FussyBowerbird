@@ -64,7 +64,7 @@ enum Cmd {
         #[command(flatten)]
         page: Page,
     },
-    /// List the objects already used, or ask whether one is free: used till receipt
+    /// List the objects already used, or ask whether one is free: used till receipt (exits 1 when taken)
     Used {
         /// Words to look for in the objects
         word: Vec<String>,
@@ -274,6 +274,8 @@ fn act(cmd: Cmd) -> Result<bool> {
                 }
                 if hits.is_empty() {
                     println!("free");
+                } else if !word.is_empty() {
+                    return Ok(false); // taken: exit 1 so scripts can branch
                 }
             } else {
                 println!("{} objects used: {}", hits.len(), hits.iter().map(|c| c.object.as_str()).collect::<Vec<_>>().join("; "));

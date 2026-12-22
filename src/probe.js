@@ -14,6 +14,7 @@ const far = (a, b) => Math.abs(a[0]-b[0]) + Math.abs(a[1]-b[1]) + Math.abs(a[2]-
 
 // every run of text: its ink box as a quad in screen pixels, and sample points along it
 const runs = [];
+let words = 0; // per text node: a wrapped node has one quad per line but its words once
 const ink = (cs, s) => { ctx.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`; return ctx.measureText(s); };
 const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
 for (let n; n = walk.nextNode();) {
@@ -41,6 +42,7 @@ for (let n; n = walk.nextNode();) {
       quads.push([[c.left, c.top + k], [c.right, c.top + k], [c.right, c.bottom - k], [c.left, c.bottom - k]]);
     }
   }
+  if (quads.length) words += s.split(/\s+/).filter(w => /[\p{L}\p{N}]/u.test(w)).length;
   for (const q of quads) runs.push({s, el, q, cs, px: parseFloat(cs.fontSize) * scale});
 }
 const at = (q, u, v) => [0, 1].map(i => (q[0][i] * (1-u) + q[1][i] * u) * (1-v) + (q[3][i] * (1-u) + q[2][i] * u) * v);
@@ -90,7 +92,6 @@ for (let i = 0; i < runs.length; i++) for (let j = i + 1; j < runs.length; j++) 
   if (a.el === b.el || a.s.trim() === b.s.trim() || Math.max(a.s.trim().length, b.s.trim().length) < 2 || a.el.closest('[data-covered]') || b.el.closest('[data-covered]')) continue;
   const g = gap(a.q, b.q); if (g > Math.min(a.px, b.px) * .12) say('FAIL', 'overlap', a.s, `touches "${b.s.trim().slice(0, 40)}" by ${Math.round(g)}px`);
 }
-const words = runs.map(r => r.s).join(' ').split(/\s+/).filter(w => /[\p{L}\p{N}]/u.test(w)).length;
 if (!runs.length) say('WARN', 'empty', '', 'no live text found; nothing to check');
 return JSON.stringify({out, fonts: [...fonts], words});
 })()

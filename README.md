@@ -77,7 +77,7 @@ The agent designs the cover, renders it, fixes whatever the check reports and lo
 ```sh
 fussybowerbird render cover.html          # covers/cover.webp + covers/cover-800w.webp, then the check
 fussybowerbird check *.html               # check only; add --json for scripts
-fussybowerbird used receipt               # has this object been used? prints "free" if not
+fussybowerbird used receipt               # has this object been used? prints "free" (exit 0) or the match (exit 1)
 fussybowerbird log cover.html --object "till receipt" --reference "none"
 fussybowerbird preview covers             # one sign-off page for a batch
 ```
