@@ -63,7 +63,10 @@ for (const r of runs) {
   }
   // what is on top of the words, and what is under them
   const N = 17, under = []; let hid = 0, seen = 0, low = 99;
-  const paint = e => { const c = getComputedStyle(e), s = e.ownerSVGElement ? c.fill : c.backgroundColor; if (!s || s === 'none' || /url\(/.test(s)) return null; const k = rgb(s); return k[3] * (e.ownerSVGElement ? +c.fillOpacity : 1) * +c.opacity < .6 ? null : k; };
+  // a pattern counts as the colour of the shape that fills its tile; dots and lines on nothing stay see-through, and so do gradients
+  const tile = s => { const p = document.getElementById((/#([^"')]+)/.exec(s) || [])[1]); if (!p || p.tagName !== 'pattern' || p.getAttribute('patternUnits') !== 'userSpaceOnUse') return null;
+    const all = p.width.baseVal.value * p.height.baseVal.value; for (const e of p.querySelectorAll('rect,path,polygon')) { const b = e.getBBox(); if (b.width * b.height >= all * .9) { const k = paint(e); if (k) return k; } } return null; };
+  const paint = e => { const c = getComputedStyle(e), s = e.ownerSVGElement ? c.fill : c.backgroundColor; if (!s || s === 'none') return null; if (/url\(/.test(s)) return tile(s); const k = rgb(s); return k[3] * (e.ownerSVGElement ? +c.fillOpacity : 1) * +c.opacity < .6 ? null : k; };
   const me = rgb(r.el.ownerSVGElement ? r.cs.fill : r.cs.color);
   for (let i = 0; i < N; i++) {
     const [x, y] = at(r.q, (i + .5) / N, .5); if (x < 0 || y < 0 || x >= W || y >= H) continue;

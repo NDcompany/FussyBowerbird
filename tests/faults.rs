@@ -34,6 +34,21 @@ fn every_fault_is_named() {
         ("font", "<text x='100' y='300' style='font-family:NoSuchFace'>Fallback</text>", vec!["font"]),
         ("small", "<text x='100' y='300' style='font-size:12px'>Tiny words</text>", vec!["small"]),
         ("contrast", "<text x='100' y='300' style='fill:#ddd'>Pale words</text>", vec!["contrast"]),
+        (
+            "light on a dark pattern",
+            "<pattern id='p' width='12' height='14' patternUnits='userSpaceOnUse'><rect width='12' height='14' fill='#222'/><rect y='11' width='12' height='3' fill='#111'/></pattern><rect width='1200' height='630' fill='url(#p)'/><text x='100' y='300' style='fill:#fff'>Felt board</text>",
+            vec![],
+        ),
+        (
+            "dark on a dark pattern",
+            "<pattern id='p' width='12' height='14' patternUnits='userSpaceOnUse'><rect width='12' height='14' fill='#222'/><rect y='11' width='12' height='3' fill='#111'/></pattern><rect width='1200' height='630' fill='url(#p)'/><text x='100' y='300'>Felt board</text>",
+            vec!["contrast"],
+        ),
+        (
+            "grain over words",
+            "<text x='100' y='300'>Printed words</text><pattern id='p' width='12' height='14' patternUnits='userSpaceOnUse'><rect width='2' height='2' fill='#c00'/></pattern><rect width='1200' height='630' fill='url(#p)'/>",
+            vec![],
+        ),
         ("empty", "<circle cx='300' cy='300' r='90'/>", vec!["empty"]),
     ] {
         assert_eq!(check(d.path(), name, svg), want, "{name}");
