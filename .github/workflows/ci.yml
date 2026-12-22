@@ -47,6 +47,10 @@ jobs:
       - run: cargo build --release --locked --target "$TARGET"
       - run: |
           gh release create "$TAG" --verify-tag --generate-notes || gh release view "$TAG"
+          if [ "$TARGET" = x86_64-unknown-linux-gnu ]; then # once: the list of dependencies (SBOM)
+            gh api "repos/$GITHUB_REPOSITORY/dependency-graph/sbom" --jq .sbom > fussybowerbird.spdx.json
+            gh release upload "$TAG" fussybowerbird.spdx.json
+          fi
           name="fussybowerbird-$TARGET"
           if [ "$RUNNER_OS" = Windows ]; then
             (cd "target/$TARGET/release" && 7z a "$OLDPWD/$name.zip" fussybowerbird.exe)
