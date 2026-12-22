@@ -51,6 +51,17 @@ You need Chrome, Chromium or Edge.
 cargo install --git https://github.com/NDcompany/FussyBowerbird --locked
 ```
 
+Or with Homebrew or Scoop:
+
+```bash
+brew install oceanofanything/tap/fussybowerbird        # macOS and Linux
+```
+
+```powershell
+scoop bucket add ndco https://github.com/OCEANOFANYTHING/homebrew-tap   # Windows
+scoop install ndco/fussybowerbird
+```
+
 Or download a prebuilt binary for Windows, macOS (Intel and Apple silicon) or Linux (x86-64 and ARM64) from [Releases](https://github.com/NDcompany/FussyBowerbird/releases) and put it on your `PATH`.
 
 **2. Add the skill to your agent**
