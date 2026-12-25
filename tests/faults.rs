@@ -54,3 +54,47 @@ fn every_fault_is_named() {
         assert_eq!(check(d.path(), name, svg), want, "{name}");
     }
 }
+
+/// Serves a stylesheet and its font, and hangs up on the first request for each, as a shaky network would.
+/// `tests/box.ttf` is our own one-letter font: "A" is a plain box.
+#[test]
+fn a_lost_font_request_is_tried_again() {
+    use std::io::{Read, Write};
+    let server = std::net::TcpListener::bind("127.0.0.1:0").unwrap();
+    let port = server.local_addr().unwrap().port();
+    std::thread::spawn(move || {
+        let mut asked = std::collections::HashSet::new();
+        for mut c in server.incoming().flatten() {
+            let mut b = [0; 4096];
+            let n = c.read(&mut b).unwrap_or(0);
+            let ask = String::from_utf8_lossy(&b[..n]).into_owned();
+            let path = ask.split(' ').nth(1).unwrap_or("").to_owned();
+            let (kind, body): (_, &[u8]) = match path.as_str() {
+                "/link.css" => ("text/css", b"@font-face{font-family:Box;src:url(/link.ttf)}"),
+                "/import.css" => ("text/css", b"@font-face{font-family:Box;src:url(/import.ttf)}"),
+                "/link.ttf" | "/import.ttf" => ("font/ttf", include_bytes!("box.ttf")),
+                _ => continue, // a connection opened ahead of time, with nothing asked on it
+            };
+            if !asked.insert(path) {
+                let head = format!(
+                    "HTTP/1.1 200 OK\r\nContent-Type: {kind}\r\nContent-Length: {}\r\nAccess-Control-Allow-Origin: *\r\nCache-Control: no-store\r\nConnection: close\r\n\r\n",
+                    body.len()
+                );
+                let _ = c.write_all(head.as_bytes()).and_then(|_| c.write_all(body));
+            }
+        }
+    });
+    let d = tempfile::tempdir().unwrap();
+    for (name, load) in [
+        (
+            "link",
+            format!(
+                "</svg><link rel='stylesheet' href='http://127.0.0.1:{port}/link.css'><svg width='1200' height='630' style='position:absolute;left:0;top:0'>"
+            ),
+        ),
+        ("import", format!("<style>@import url(http://127.0.0.1:{port}/import.css);</style>")),
+    ] {
+        let svg = format!("{load}<text x='100' y='300' style='font-family:Box'>AAAA</text>");
+        assert_eq!(check(d.path(), name, &svg), Vec::<String>::new(), "{name}");
+    }
+}
