@@ -123,7 +123,7 @@ It is light on agent tokens too. `SKILL.md` is 3.7 KB, against 5.5 to 26 KB for 
 
 - The check reads live text. Text converted to outlines or baked into an image is invisible to it.
 - It finds layout faults, not bad taste. Look at the result.
-- Web fonts need a network connection the first time they are used.
+- Web fonts need a network connection the first time they are used. A font or stylesheet request that gets lost is tried again before the check calls the font missing.
 
 ## Contributing
 

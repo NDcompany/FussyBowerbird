@@ -45,6 +45,10 @@ pub struct Browser {
     id: u64,
     size: (u32, u32),
     draw: bool,
+    /// A stylesheet or font of the open page never arrived.
+    lost: bool,
+    /// Second looks left for the whole run, so a batch without a network does not wait on every cover.
+    retries: u32,
     profile: Option<tempfile::TempDir>,
 }
 
@@ -111,11 +115,12 @@ impl Browser {
             .with_context(|| format!("could not start {}", exe.display()))?;
         match connect(&mut child, profile.path()) {
             Ok(ws) => {
-                let mut b = Browser { child, ws, session: String::new(), id: 0, size, draw, profile: Some(profile) };
+                let mut b = Browser { child, ws, session: String::new(), id: 0, size, draw, lost: false, retries: 10, profile: Some(profile) };
                 let t = b.call("Target.createTarget", json!({"url": "about:blank"}))?;
                 let s = b.call("Target.attachToTarget", json!({"targetId": t["targetId"], "flatten": true}))?;
                 b.session = s["sessionId"].as_str().context("Chrome gave no session")?.into();
                 b.call("Page.enable", json!({}))?;
+                b.call("Network.enable", json!({}))?;
                 b.call(
                     "Emulation.setDeviceMetricsOverride",
                     json!({"width": size.0, "height": size.1, "deviceScaleFactor": if draw { 2 } else { 1 }, "mobile": false}),
@@ -133,7 +138,11 @@ impl Browser {
     fn read(&mut self) -> Result<Value> {
         loop {
             match self.ws.read().context("Chrome stopped answering")? {
-                Message::Text(t) => return Ok(serde_json::from_str(&t)?),
+                Message::Text(t) => {
+                    let m: Value = serde_json::from_str(&t)?;
+                    self.lost |= lost(&m);
+                    return Ok(m);
+                }
                 Message::Close(_) => bail!("Chrome closed the connection"),
                 _ => {}
             }
@@ -191,9 +200,18 @@ impl Browser {
         if !full.is_file() {
             bail!("no such file");
         }
-        let id = self.send("Page.navigate", json!({"url": file_url(&full)}))?;
-        self.answer(id, true)?;
-        self.eval("document.fonts.ready.then(() => Promise.all([...document.images].map(i => i.decode().catch(() => {})))).then(() => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)))).then(() => 1)")?;
+        // one lost request would otherwise draw a fallback face and blame the cover for it
+        for last in [false, false, true] {
+            self.lost = false;
+            let id = self.send("Page.navigate", json!({"url": file_url(&full)}))?;
+            self.answer(id, true)?;
+            self.eval("document.fonts.ready.then(() => Promise.all([...document.images].map(i => i.decode().catch(() => {})))).then(() => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)))).then(() => 1)")?;
+            if !self.lost || last || self.retries == 0 {
+                break;
+            }
+            self.retries -= 1;
+            std::thread::sleep(Duration::from_secs(1));
+        }
         let shot = self.call(
             "Page.captureScreenshot",
             json!({"format": "png", "optimizeForSpeed": true, "clip": {"x": 0, "y": 0, "width": self.size.0, "height": self.size.1, "scale": if self.draw { 1.0 } else { 0.25 }}}),
@@ -203,6 +221,14 @@ impl Browser {
         let seen = serde_json::from_str(seen.as_str().context("the check read nothing")?)?;
         Ok((image::load_from_memory(&png)?.to_rgb8(), seen))
     }
+}
+
+/// True for a stylesheet or font that the network lost or a server was too busy to send. A 404 stays a 404, so it is not one.
+fn lost(m: &Value) -> bool {
+    let p = &m["params"];
+    let busy = |s: u64| s == 429 || s >= 500;
+    matches!(p["type"].as_str(), Some("Stylesheet" | "Font"))
+        && (m["method"] == "Network.loadingFailed" || m["method"] == "Network.responseReceived" && p["response"]["status"].as_u64().is_some_and(busy))
 }
 
 /// Chrome writes the port it chose into its profile folder.
