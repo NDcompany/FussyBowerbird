@@ -1,6 +1,6 @@
 {
   "name": "fussy-bowerbird",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Draws one-off cover images from a real object in the story, checks them for hidden and cut words, and keeps a record so no design repeats.",
   "author": { "name": "N&D Co.", "url": "https://ndcompany.in" },
   "repository": "https://github.com/NDcompany/FussyBowerbird",

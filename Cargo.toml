@@ -1,6 +1,6 @@
 [package]
 name = "fussybowerbird"
-version = "0.1.2"
+version = "0.1.3"
 edition = "2024"
 rust-version = "1.88"
 description = "Renders and checks one-off cover images drawn in HTML, and keeps a record so no design repeats"
