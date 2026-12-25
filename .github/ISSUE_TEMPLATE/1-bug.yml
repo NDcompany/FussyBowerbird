@@ -1,0 +1,50 @@
+name: Something doesn't work
+description: Report a bug
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please attach the HTML file, or a small one that shows the same problem. Leave out anything private.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      placeholder: |
+        1. Save this HTML ...
+        2. Run fussybowerbird ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: FussyBowerbird version
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System and browser, for example Windows 11 with Chrome 150
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - "render: the picture is wrong"
+        - "check: it missed a fault"
+        - "check: it reported something that is fine"
+        - "The record of used designs"
+        - "The skill, with an AI agent"
+        - "Installing"
+        - "Somewhere else"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else

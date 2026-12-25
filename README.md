@@ -127,7 +127,11 @@ It is light on agent tokens too. `SKILL.md` is 3.7 KB, against 5.5 to 26 KB for 
 
 ## Contributing
 
-Issues and pull requests are welcome. `cargo test` runs the suite. Please open an issue before large changes.
+Cover designs, bug reports, testing and code are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) shows how to start, and the [good first issues](https://github.com/NDcompany/FussyBowerbird/contribute) say which file to open and how to test.
+
+## Contributors
+
+People who have helped, listed with their permission. The list starts empty: [be the first](CONTRIBUTING.md).
 
 ## Licence and credits
 
