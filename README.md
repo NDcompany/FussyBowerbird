@@ -83,6 +83,25 @@ Claude Code users can install it as a plugin instead:
 
 The agent designs the cover, renders it, fixes whatever the check reports and logs it. The [wiki](https://github.com/NDcompany/FussyBowerbird/wiki) walks through a full run with screenshots.
 
+### Make a cover by hand
+
+```sh
+# copy the example
+curl -LO https://raw.githubusercontent.com/NDcompany/FussyBowerbird/main/skills/fussy-bowerbird/examples/billboard.html
+cp billboard.html cover.html
+
+# edit the <text ...> lines in cover.html, then render it
+fussybowerbird render cover.html
+
+# make one mistake on purpose: push a line off the page, then check
+sed -i.bak 's/x="120" y="170"/x="1400" y="170"/' cover.html
+fussybowerbird check cover.html
+
+# fix it and render again
+mv cover.html.bak cover.html
+fussybowerbird render cover.html
+```
+
 ## CLI
 
 ```sh
